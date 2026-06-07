@@ -1,0 +1,149 @@
+{
+  "capture_info": {
+    "location": "bedroom-extender-on",
+    "captured_at": "2026-06-07T12:02:25.610861",
+    "ssid": "SpectrumSetup-AC0A",
+    "purpose": "Noise floor baseline before bedroom scan and power-off hotspot test",
+    "hackrf_settings": {
+      "lna_gain": 32,
+      "vga_gain": 40,
+      "bin_width_hz": 50000
+    }
+  },
+  "bands": {
+    "2.4ghz_ch11": {
+      "label": "2.4 GHz - Channel 11 (SpectrumSetup-AC0A)",
+      "channel": 11,
+      "center_freq_mhz": 2462,
+      "target_range_mhz": "2452-2472",
+      "noise_floor_dbm": -60.2,
+      "in_channel_stats": {
+        "min_dbm": -80.1,
+        "p10_dbm": -67.0,
+        "median_dbm": -59.7,
+        "mean_dbm": -60.4,
+        "p90_dbm": -54.3,
+        "max_dbm": -49.8
+      },
+      "out_of_channel_stats": {
+        "min_dbm": -83.6,
+        "p10_dbm": -68.3,
+        "median_dbm": -60.2,
+        "mean_dbm": -60.8,
+        "p90_dbm": -54.5,
+        "max_dbm": -41.1
+      },
+      "full_band_stats": {
+        "min_dbm": -83.6,
+        "p10_dbm": -67.9,
+        "median_dbm": -60.1,
+        "mean_dbm": -60.7,
+        "p90_dbm": -54.4,
+        "max_dbm": -41.1
+      },
+      "peak_in_channel_dbm": -49.8,
+      "snr_db": 10.4,
+      "sweep_file": "noise-bedroom-extender-on-2.4ghz_ch11-20260607-120225.txt"
+    },
+    "5ghz_ch157": {
+      "label": "5 GHz - Channel 157 (SpectrumSetup-AC0A)",
+      "channel": 157,
+      "center_freq_mhz": 5785,
+      "target_range_mhz": "5775-5795",
+      "noise_floor_dbm": -56.4,
+      "in_channel_stats": {
+        "min_dbm": -96.4,
+        "p10_dbm": -64.6,
+        "median_dbm": -56.2,
+        "mean_dbm": -57.0,
+        "p90_dbm": -50.6,
+        "max_dbm": -41.7
+      },
+      "out_of_channel_stats": {
+        "min_dbm": -104.0,
+        "p10_dbm": -64.6,
+        "median_dbm": -56.4,
+        "mean_dbm": -57.3,
+        "p90_dbm": -51.2,
+        "max_dbm": -46.7
+      },
+      "full_band_stats": {
+        "min_dbm": -104.0,
+        "p10_dbm": -64.6,
+        "median_dbm": -56.3,
+        "mean_dbm": -57.2,
+        "p90_dbm": -51.0,
+        "max_dbm": -41.7
+      },
+      "peak_in_channel_dbm": -41.7,
+      "snr_db": 14.7,
+      "sweep_file": "noise-bedroom-extender-on-5ghz_ch157-20260607-120225.txt"
+    }
+  },
+  "interference": {
+    "2.4ghz_full": {
+      "label": "2.4 GHz full ISM",
+      "sweep_range_mhz": "2400:2500",
+      "noise_floor_median_dbm": -59.8,
+      "strongest_non_target_peaks": [
+        {
+          "freq_mhz": 2439.95,
+          "power_dbm": -41.8
+        },
+        {
+          "freq_mhz": 2479.95,
+          "power_dbm": -49.3
+        },
+        {
+          "freq_mhz": 2422.82,
+          "power_dbm": -49.6
+        },
+        {
+          "freq_mhz": 2404.26,
+          "power_dbm": -50.3
+        },
+        {
+          "freq_mhz": 2497.43,
+          "power_dbm": -50.8
+        },
+        {
+          "freq_mhz": 2451.98,
+          "power_dbm": -61.6
+        }
+      ],
+      "sweep_file": "noise-bedroom-extender-on-2.4ghz_full-20260607-120225.txt"
+    },
+    "5ghz_lower": {
+      "label": "5 GHz UNII-2",
+      "sweep_range_mhz": "5700:5900",
+      "noise_floor_median_dbm": -56.4,
+      "strongest_non_target_peaks": [
+        {
+          "freq_mhz": 5857.97,
+          "power_dbm": -36.1
+        },
+        {
+          "freq_mhz": 5887.97,
+          "power_dbm": -41.8
+        },
+        {
+          "freq_mhz": 5713.32,
+          "power_dbm": -42.2
+        },
+        {
+          "freq_mhz": 5817.72,
+          "power_dbm": -43.0
+        },
+        {
+          "freq_mhz": 5759.95,
+          "power_dbm": -45.1
+        },
+        {
+          "freq_mhz": 5871.44,
+          "power_dbm": -45.1
+        }
+      ],
+      "sweep_file": "noise-bedroom-extender-on-5ghz_lower-20260607-120225.txt"
+    }
+  }
+}

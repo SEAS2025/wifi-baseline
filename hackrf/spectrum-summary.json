@@ -1,0 +1,38 @@
+{
+  "ssid": "SpectrumSetup-AC0A",
+  "captured_at": "2026-06-07T11:27:49",
+  "location": "router-office (~40 ft from house)",
+  "method": "HackRF One + hackrf_sweep + WiFi adapter cross-reference",
+  "frequencies": [
+    {
+      "band": "5 GHz",
+      "channel": 157,
+      "center_freq_mhz": 5785,
+      "channel_width_mhz": 20,
+      "freq_range_mhz": "5775 - 5795",
+      "bssid": "dc:08:da:97:ac:08",
+      "hackrf_peak_power_dbm": -41.7,
+      "hackrf_peak_freq_mhz": 5800,
+      "wifi_adapter_signal": "99%",
+      "status": "ACTIVE - currently connected, strongest RF signature"
+    },
+    {
+      "band": "2.4 GHz",
+      "channel": 11,
+      "center_freq_mhz": 2462,
+      "channel_width_mhz": 20,
+      "freq_range_mhz": "2452 - 2472",
+      "bssid": "dc:08:da:97:ac:07",
+      "hackrf_peak_power_dbm": -52.4,
+      "hackrf_peak_freq_mhz": 2462,
+      "wifi_adapter_signal": "99% (when visible)",
+      "status": "ACTIVE - beaconing, lower traffic since laptop is on 5 GHz"
+    }
+  ],
+  "notes": [
+    "WiFi adapter reports Channel 157 (5 GHz) as the active connection.",
+    "HackRF confirms strong RF energy at 5785-5800 MHz matching Channel 157.",
+    "2.4 GHz Channel 11 also visible at 2462 MHz but with less traffic (expected when connected to 5 GHz).",
+    "For bedroom comparison, re-run hackrf_sweep at these exact frequency ranges."
+  ]
+}

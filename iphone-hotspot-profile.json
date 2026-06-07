@@ -1,0 +1,36 @@
+{
+  "device": "iPhone 13 mini",
+  "carrier": "Verizon LTE",
+  "area_code": "29172",
+  "captured_at": "2026-06-07",
+  "ssid": "iPhone",
+  "bssid": "2e:b0:d4:77:e0:3e",
+  "auth": "WPA3-Personal (H2E)",
+  "active_connection": {
+    "band": "5 GHz",
+    "channel": 149,
+    "center_freq_mhz": 5745,
+    "channel_width_mhz": 20,
+    "freq_range_mhz": "5735-5755",
+    "signal_percent": 90,
+    "signal_dbm_est": -55.0,
+    "link_mbps": "866.7 RX / 866.7 TX"
+  },
+  "exclude_from_interference_test": {
+    "channels": [149],
+    "freq_ranges_mhz": [
+      {"band": "5 GHz", "low": 5735, "high": 5755, "note": "iPhone hotspot primary - ch 149"}
+    ],
+    "bssids": ["2e:b0:d4:77:e0:3e"]
+  },
+  "other_networks_visible_during_hotspot_test": {
+    "SpectrumSetup-AC0A": {"channel": 157, "freq_mhz": 5785, "signal": "30%"},
+    "SpectrumSetup-C1DA": {"channel": 6, "freq_mhz": 2437, "signal": "11%"},
+    "home-net": {"channel": 1, "freq_mhz": 2412, "signal": "13%"}
+  },
+  "notes": [
+    "iPhone hotspot broadcasting 5 GHz only (ch 149) - no 2.4 GHz BSSID visible in scan",
+    "Exclude 5735-5755 MHz and ch 149 when analyzing HackRF sweeps during hotspot test",
+    "Spectrum router (ch 157 @ 5785 MHz) still visible at 30% - house power may still be on for office router"
+  ]
+}

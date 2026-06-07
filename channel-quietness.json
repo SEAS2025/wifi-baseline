@@ -1,0 +1,351 @@
+{
+  "source": "HackRF all-power-off sweep (no in-house sources)",
+  "quietest_2.4ghz": [
+    {
+      "channel": 11,
+      "freq_mhz": 2462,
+      "peak_dbm": -50.9,
+      "mean_dbm": -60.6,
+      "median_dbm": -59.8
+    },
+    {
+      "channel": 4,
+      "freq_mhz": 2427,
+      "peak_dbm": -50.6,
+      "mean_dbm": -61.3,
+      "median_dbm": -60.2
+    },
+    {
+      "channel": 1,
+      "freq_mhz": 2412,
+      "peak_dbm": -50.5,
+      "mean_dbm": -60.5,
+      "median_dbm": -59.7
+    },
+    {
+      "channel": 2,
+      "freq_mhz": 2417,
+      "peak_dbm": -50.5,
+      "mean_dbm": -60.6,
+      "median_dbm": -59.6
+    },
+    {
+      "channel": 3,
+      "freq_mhz": 2422,
+      "peak_dbm": -50.5,
+      "mean_dbm": -61.2,
+      "median_dbm": -60.2
+    }
+  ],
+  "loudest_2.4ghz": [
+    {
+      "channel": 13,
+      "freq_mhz": 2472,
+      "peak_dbm": -41.6,
+      "mean_dbm": -60.3,
+      "median_dbm": -59.6
+    },
+    {
+      "channel": 5,
+      "freq_mhz": 2432,
+      "peak_dbm": -37.0,
+      "mean_dbm": -60.8,
+      "median_dbm": -59.8
+    },
+    {
+      "channel": 6,
+      "freq_mhz": 2437,
+      "peak_dbm": -37.0,
+      "mean_dbm": -61.0,
+      "median_dbm": -60.0
+    },
+    {
+      "channel": 7,
+      "freq_mhz": 2442,
+      "peak_dbm": -37.0,
+      "mean_dbm": -60.5,
+      "median_dbm": -59.5
+    },
+    {
+      "channel": 8,
+      "freq_mhz": 2447,
+      "peak_dbm": -37.0,
+      "mean_dbm": -60.6,
+      "median_dbm": -59.6
+    }
+  ],
+  "quietest_5ghz": [
+    {
+      "channel": 161,
+      "freq_mhz": 5805,
+      "peak_dbm": -47.4,
+      "mean_dbm": -57.6,
+      "median_dbm": -56.7
+    },
+    {
+      "channel": 140,
+      "freq_mhz": 5700,
+      "peak_dbm": -47.3,
+      "mean_dbm": -57.2,
+      "median_dbm": -55.9
+    },
+    {
+      "channel": 144,
+      "freq_mhz": 5720,
+      "peak_dbm": -47.3,
+      "mean_dbm": -57.0,
+      "median_dbm": -56.2
+    },
+    {
+      "channel": 169,
+      "freq_mhz": 5845,
+      "peak_dbm": -47.1,
+      "mean_dbm": -57.3,
+      "median_dbm": -56.1
+    },
+    {
+      "channel": 149,
+      "freq_mhz": 5745,
+      "peak_dbm": -45.0,
+      "mean_dbm": -57.5,
+      "median_dbm": -56.4
+    },
+    {
+      "channel": 165,
+      "freq_mhz": 5825,
+      "peak_dbm": -44.6,
+      "mean_dbm": -57.6,
+      "median_dbm": -57.0
+    },
+    {
+      "channel": 153,
+      "freq_mhz": 5765,
+      "peak_dbm": -42.6,
+      "mean_dbm": -56.0,
+      "median_dbm": -55.2
+    },
+    {
+      "channel": 157,
+      "freq_mhz": 5785,
+      "peak_dbm": -40.1,
+      "mean_dbm": -57.5,
+      "median_dbm": -56.6
+    }
+  ],
+  "loudest_5ghz": [
+    {
+      "channel": 140,
+      "freq_mhz": 5700,
+      "peak_dbm": -47.3,
+      "mean_dbm": -57.2,
+      "median_dbm": -55.9
+    },
+    {
+      "channel": 144,
+      "freq_mhz": 5720,
+      "peak_dbm": -47.3,
+      "mean_dbm": -57.0,
+      "median_dbm": -56.2
+    },
+    {
+      "channel": 169,
+      "freq_mhz": 5845,
+      "peak_dbm": -47.1,
+      "mean_dbm": -57.3,
+      "median_dbm": -56.1
+    },
+    {
+      "channel": 149,
+      "freq_mhz": 5745,
+      "peak_dbm": -45.0,
+      "mean_dbm": -57.5,
+      "median_dbm": -56.4
+    },
+    {
+      "channel": 165,
+      "freq_mhz": 5825,
+      "peak_dbm": -44.6,
+      "mean_dbm": -57.6,
+      "median_dbm": -57.0
+    },
+    {
+      "channel": 153,
+      "freq_mhz": 5765,
+      "peak_dbm": -42.6,
+      "mean_dbm": -56.0,
+      "median_dbm": -55.2
+    },
+    {
+      "channel": 157,
+      "freq_mhz": 5785,
+      "peak_dbm": -40.1,
+      "mean_dbm": -57.5,
+      "median_dbm": -56.6
+    },
+    {
+      "channel": 172,
+      "freq_mhz": 5860,
+      "peak_dbm": -36.0,
+      "mean_dbm": -56.9,
+      "median_dbm": -56.0
+    }
+  ],
+  "all_2.4ghz": [
+    {
+      "channel": 11,
+      "freq_mhz": 2462,
+      "peak_dbm": -50.9,
+      "mean_dbm": -60.6,
+      "median_dbm": -59.8
+    },
+    {
+      "channel": 4,
+      "freq_mhz": 2427,
+      "peak_dbm": -50.6,
+      "mean_dbm": -61.3,
+      "median_dbm": -60.2
+    },
+    {
+      "channel": 1,
+      "freq_mhz": 2412,
+      "peak_dbm": -50.5,
+      "mean_dbm": -60.5,
+      "median_dbm": -59.7
+    },
+    {
+      "channel": 2,
+      "freq_mhz": 2417,
+      "peak_dbm": -50.5,
+      "mean_dbm": -60.6,
+      "median_dbm": -59.6
+    },
+    {
+      "channel": 3,
+      "freq_mhz": 2422,
+      "peak_dbm": -50.5,
+      "mean_dbm": -61.2,
+      "median_dbm": -60.2
+    },
+    {
+      "channel": 9,
+      "freq_mhz": 2452,
+      "peak_dbm": -50.5,
+      "mean_dbm": -60.8,
+      "median_dbm": -59.9
+    },
+    {
+      "channel": 10,
+      "freq_mhz": 2457,
+      "peak_dbm": -50.5,
+      "mean_dbm": -60.5,
+      "median_dbm": -59.5
+    },
+    {
+      "channel": 12,
+      "freq_mhz": 2467,
+      "peak_dbm": -50.1,
+      "mean_dbm": -60.6,
+      "median_dbm": -59.6
+    },
+    {
+      "channel": 13,
+      "freq_mhz": 2472,
+      "peak_dbm": -41.6,
+      "mean_dbm": -60.3,
+      "median_dbm": -59.6
+    },
+    {
+      "channel": 5,
+      "freq_mhz": 2432,
+      "peak_dbm": -37.0,
+      "mean_dbm": -60.8,
+      "median_dbm": -59.8
+    },
+    {
+      "channel": 6,
+      "freq_mhz": 2437,
+      "peak_dbm": -37.0,
+      "mean_dbm": -61.0,
+      "median_dbm": -60.0
+    },
+    {
+      "channel": 7,
+      "freq_mhz": 2442,
+      "peak_dbm": -37.0,
+      "mean_dbm": -60.5,
+      "median_dbm": -59.5
+    },
+    {
+      "channel": 8,
+      "freq_mhz": 2447,
+      "peak_dbm": -37.0,
+      "mean_dbm": -60.6,
+      "median_dbm": -59.6
+    }
+  ],
+  "all_5ghz": [
+    {
+      "channel": 161,
+      "freq_mhz": 5805,
+      "peak_dbm": -47.4,
+      "mean_dbm": -57.6,
+      "median_dbm": -56.7
+    },
+    {
+      "channel": 140,
+      "freq_mhz": 5700,
+      "peak_dbm": -47.3,
+      "mean_dbm": -57.2,
+      "median_dbm": -55.9
+    },
+    {
+      "channel": 144,
+      "freq_mhz": 5720,
+      "peak_dbm": -47.3,
+      "mean_dbm": -57.0,
+      "median_dbm": -56.2
+    },
+    {
+      "channel": 169,
+      "freq_mhz": 5845,
+      "peak_dbm": -47.1,
+      "mean_dbm": -57.3,
+      "median_dbm": -56.1
+    },
+    {
+      "channel": 149,
+      "freq_mhz": 5745,
+      "peak_dbm": -45.0,
+      "mean_dbm": -57.5,
+      "median_dbm": -56.4
+    },
+    {
+      "channel": 165,
+      "freq_mhz": 5825,
+      "peak_dbm": -44.6,
+      "mean_dbm": -57.6,
+      "median_dbm": -57.0
+    },
+    {
+      "channel": 153,
+      "freq_mhz": 5765,
+      "peak_dbm": -42.6,
+      "mean_dbm": -56.0,
+      "median_dbm": -55.2
+    },
+    {
+      "channel": 157,
+      "freq_mhz": 5785,
+      "peak_dbm": -40.1,
+      "mean_dbm": -57.5,
+      "median_dbm": -56.6
+    },
+    {
+      "channel": 172,
+      "freq_mhz": 5860,
+      "peak_dbm": -36.0,
+      "mean_dbm": -56.9,
+      "median_dbm": -56.0
+    }
+  ]
+}

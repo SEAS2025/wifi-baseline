@@ -1,0 +1,112 @@
+{
+  "source": "HackRF sweep",
+  "ssid": "SpectrumSetup-AC0A",
+  "bands": {
+    "2.4ghz": {
+      "peak_count": 1020,
+      "strongest_peaks": [
+        {
+          "freq_mhz": 2450.196,
+          "power_dbm": -60.4,
+          "wifi_channel": 7,
+          "band": "2.4 GHz"
+        },
+        {
+          "freq_mhz": 2417.647,
+          "power_dbm": -63.2,
+          "wifi_channel": 1,
+          "band": "2.4 GHz"
+        },
+        {
+          "freq_mhz": 2401.275,
+          "power_dbm": -64.5,
+          "wifi_channel": null,
+          "band": "2.4 GHz"
+        },
+        {
+          "freq_mhz": 2433.627,
+          "power_dbm": -65.3,
+          "wifi_channel": 4,
+          "band": "2.4 GHz"
+        },
+        {
+          "freq_mhz": 2479.216,
+          "power_dbm": -65.8,
+          "wifi_channel": 13,
+          "band": "2.4 GHz"
+        },
+        {
+          "freq_mhz": 2497.451,
+          "power_dbm": -66.4,
+          "wifi_channel": null,
+          "band": "2.4 GHz"
+        }
+      ]
+    },
+    "5ghz": {
+      "peak_count": 2040,
+      "strongest_peaks": [
+        {
+          "freq_mhz": 5766.176,
+          "power_dbm": -64.0,
+          "wifi_channel": 152,
+          "band": "5 GHz"
+        },
+        {
+          "freq_mhz": 5820.196,
+          "power_dbm": -64.9,
+          "wifi_channel": 163,
+          "band": "5 GHz"
+        },
+        {
+          "freq_mhz": 5741.961,
+          "power_dbm": -65.0,
+          "wifi_channel": 147,
+          "band": "5 GHz"
+        },
+        {
+          "freq_mhz": 5706.078,
+          "power_dbm": -65.0,
+          "wifi_channel": 140,
+          "band": "5 GHz"
+        },
+        {
+          "freq_mhz": 5882.549,
+          "power_dbm": -65.6,
+          "wifi_channel": 175,
+          "band": "5 GHz"
+        },
+        {
+          "freq_mhz": 5793.922,
+          "power_dbm": -66.2,
+          "wifi_channel": 157,
+          "band": "5 GHz"
+        },
+        {
+          "freq_mhz": 5854.706,
+          "power_dbm": -66.3,
+          "wifi_channel": 169,
+          "band": "5 GHz"
+        },
+        {
+          "freq_mhz": 5838.922,
+          "power_dbm": -66.4,
+          "wifi_channel": 166,
+          "band": "5 GHz"
+        }
+      ]
+    }
+  },
+  "expected_from_wifi_adapter": [
+    {
+      "channel": 11,
+      "freq_mhz": 2462,
+      "band": "2.4 GHz"
+    },
+    {
+      "channel": 157,
+      "freq_mhz": 5785,
+      "band": "5 GHz"
+    }
+  ]
+}

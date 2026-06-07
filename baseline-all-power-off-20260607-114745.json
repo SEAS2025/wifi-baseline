@@ -1,0 +1,218 @@
+﻿{
+    "summary":  {
+                    "signal_percent_min":  95,
+                    "all_target_bssids":  {
+
+                                          },
+                    "signal_dbm_max":  -52.5,
+                    "signal_dbm_avg":  -52.5,
+                    "rx_mbps_avg":  866.7,
+                    "connected_radio":  "802.11ac",
+                    "signal_percent_max":  95,
+                    "signal_dbm_min":  -52.5,
+                    "signal_percent_avg":  95,
+                    "connected_bssid":  "2e:b0:d4:77:e0:3e",
+                    "tx_mbps_avg":  866.7,
+                    "connected_channel":  149
+                },
+    "samples":  [
+                    {
+                        "target_bssids":  {
+
+                                          },
+                        "sample":  1,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -52.5,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T11:47:45.2117604-04:00",
+                                          "ssid":  "iPhone",
+                                          "channel":  149,
+                                          "signal_percent":  95,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  866.7,
+                                          "bssid":  "2e:b0:d4:77:e0:3e"
+                                      }
+                    },
+                    {
+                        "target_bssids":  {
+
+                                          },
+                        "sample":  2,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -52.5,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T11:47:47.3931490-04:00",
+                                          "ssid":  "iPhone",
+                                          "channel":  149,
+                                          "signal_percent":  95,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  866.7,
+                                          "bssid":  "2e:b0:d4:77:e0:3e"
+                                      }
+                    },
+                    {
+                        "target_bssids":  {
+
+                                          },
+                        "sample":  3,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -52.5,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T11:47:49.5098164-04:00",
+                                          "ssid":  "iPhone",
+                                          "channel":  149,
+                                          "signal_percent":  95,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  866.7,
+                                          "bssid":  "2e:b0:d4:77:e0:3e"
+                                      }
+                    },
+                    {
+                        "target_bssids":  {
+
+                                          },
+                        "sample":  4,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -52.5,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T11:47:51.5953954-04:00",
+                                          "ssid":  "iPhone",
+                                          "channel":  149,
+                                          "signal_percent":  95,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  866.7,
+                                          "bssid":  "2e:b0:d4:77:e0:3e"
+                                      }
+                    },
+                    {
+                        "target_bssids":  {
+
+                                          },
+                        "sample":  5,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -52.5,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T11:47:53.7098330-04:00",
+                                          "ssid":  "iPhone",
+                                          "channel":  149,
+                                          "signal_percent":  95,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  866.7,
+                                          "bssid":  "2e:b0:d4:77:e0:3e"
+                                      }
+                    },
+                    {
+                        "target_bssids":  {
+
+                                          },
+                        "sample":  6,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -52.5,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T11:47:55.8099606-04:00",
+                                          "ssid":  "iPhone",
+                                          "channel":  149,
+                                          "signal_percent":  95,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  866.7,
+                                          "bssid":  "2e:b0:d4:77:e0:3e"
+                                      }
+                    },
+                    {
+                        "target_bssids":  {
+
+                                          },
+                        "sample":  7,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -52.5,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T11:47:57.9459315-04:00",
+                                          "ssid":  "iPhone",
+                                          "channel":  149,
+                                          "signal_percent":  95,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  866.7,
+                                          "bssid":  "2e:b0:d4:77:e0:3e"
+                                      }
+                    },
+                    {
+                        "target_bssids":  {
+
+                                          },
+                        "sample":  8,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -52.5,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T11:48:00.0628300-04:00",
+                                          "ssid":  "iPhone",
+                                          "channel":  149,
+                                          "signal_percent":  95,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  866.7,
+                                          "bssid":  "2e:b0:d4:77:e0:3e"
+                                      }
+                    },
+                    {
+                        "target_bssids":  {
+
+                                          },
+                        "sample":  9,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -52.5,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T11:48:02.1766888-04:00",
+                                          "ssid":  "iPhone",
+                                          "channel":  149,
+                                          "signal_percent":  95,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  866.7,
+                                          "bssid":  "2e:b0:d4:77:e0:3e"
+                                      }
+                    },
+                    {
+                        "target_bssids":  {
+
+                                          },
+                        "sample":  10,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -52.5,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T11:48:04.2787569-04:00",
+                                          "ssid":  "iPhone",
+                                          "channel":  149,
+                                          "signal_percent":  95,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  866.7,
+                                          "bssid":  "2e:b0:d4:77:e0:3e"
+                                      }
+                    }
+                ],
+    "capture_info":  {
+                         "sample_count":  10,
+                         "interval_seconds":  2,
+                         "notes":  "Baseline capture - compare against weak bedroom readings",
+                         "captured_at":  "2026-06-07T11:48:04.3789245-04:00",
+                         "location":  "all-power-off",
+                         "target_ssid":  "SpectrumSetup-AC0A"
+                     }
+}

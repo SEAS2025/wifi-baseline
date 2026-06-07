@@ -1,0 +1,471 @@
+﻿{
+    "summary":  {
+                    "signal_percent_min":  98,
+                    "all_target_bssids":  [
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "dc:08:da:97:ac:08",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  83,
+                                                  "signal_dbm":  -58.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:dc",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  87,
+                                                  "signal_dbm":  -56.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:14",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  99,
+                                                  "signal_dbm":  -50.5
+                                              }
+                                          ],
+                    "signal_dbm_max":  -51,
+                    "signal_dbm_avg":  -51,
+                    "rx_mbps_avg":  780,
+                    "connected_radio":  "802.11ac",
+                    "signal_percent_max":  98,
+                    "signal_dbm_min":  -51,
+                    "signal_percent_avg":  98,
+                    "connected_bssid":  "fa:33:74:1e:ff:14",
+                    "tx_mbps_avg":  866.7,
+                    "connected_channel":  44
+                },
+    "samples":  [
+                    {
+                        "target_bssids":  [
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "dc:08:da:97:ac:08",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  83,
+                                                  "signal_dbm":  -58.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:dc",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  87,
+                                                  "signal_dbm":  -56.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:14",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  98,
+                                                  "signal_dbm":  -51
+                                              }
+                                          ],
+                        "sample":  1,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -51,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T12:19:42.3124605-04:00",
+                                          "ssid":  "SpectrumSetup-AC0A",
+                                          "channel":  44,
+                                          "signal_percent":  98,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  780,
+                                          "bssid":  "fa:33:74:1e:ff:14"
+                                      }
+                    },
+                    {
+                        "target_bssids":  [
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "dc:08:da:97:ac:08",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  83,
+                                                  "signal_dbm":  -58.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:dc",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  87,
+                                                  "signal_dbm":  -56.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:14",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  98,
+                                                  "signal_dbm":  -51
+                                              }
+                                          ],
+                        "sample":  2,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -51,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T12:19:44.4958463-04:00",
+                                          "ssid":  "SpectrumSetup-AC0A",
+                                          "channel":  44,
+                                          "signal_percent":  98,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  780,
+                                          "bssid":  "fa:33:74:1e:ff:14"
+                                      }
+                    },
+                    {
+                        "target_bssids":  [
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "dc:08:da:97:ac:08",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  83,
+                                                  "signal_dbm":  -58.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:dc",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  87,
+                                                  "signal_dbm":  -56.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:14",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  98,
+                                                  "signal_dbm":  -51
+                                              }
+                                          ],
+                        "sample":  3,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -51,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T12:19:46.6100855-04:00",
+                                          "ssid":  "SpectrumSetup-AC0A",
+                                          "channel":  44,
+                                          "signal_percent":  98,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  780,
+                                          "bssid":  "fa:33:74:1e:ff:14"
+                                      }
+                    },
+                    {
+                        "target_bssids":  [
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "dc:08:da:97:ac:08",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  83,
+                                                  "signal_dbm":  -58.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:dc",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  87,
+                                                  "signal_dbm":  -56.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:14",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  99,
+                                                  "signal_dbm":  -50.5
+                                              }
+                                          ],
+                        "sample":  4,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -51,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T12:19:48.7121865-04:00",
+                                          "ssid":  "SpectrumSetup-AC0A",
+                                          "channel":  44,
+                                          "signal_percent":  98,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  780,
+                                          "bssid":  "fa:33:74:1e:ff:14"
+                                      }
+                    },
+                    {
+                        "target_bssids":  [
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "dc:08:da:97:ac:08",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  83,
+                                                  "signal_dbm":  -58.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:dc",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  87,
+                                                  "signal_dbm":  -56.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:14",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  99,
+                                                  "signal_dbm":  -50.5
+                                              }
+                                          ],
+                        "sample":  5,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -51,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T12:19:50.8570759-04:00",
+                                          "ssid":  "SpectrumSetup-AC0A",
+                                          "channel":  44,
+                                          "signal_percent":  98,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  780,
+                                          "bssid":  "fa:33:74:1e:ff:14"
+                                      }
+                    },
+                    {
+                        "target_bssids":  [
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "dc:08:da:97:ac:08",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  83,
+                                                  "signal_dbm":  -58.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:dc",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  87,
+                                                  "signal_dbm":  -56.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:14",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  99,
+                                                  "signal_dbm":  -50.5
+                                              }
+                                          ],
+                        "sample":  6,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -51,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T12:19:52.9775656-04:00",
+                                          "ssid":  "SpectrumSetup-AC0A",
+                                          "channel":  44,
+                                          "signal_percent":  98,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  780,
+                                          "bssid":  "fa:33:74:1e:ff:14"
+                                      }
+                    },
+                    {
+                        "target_bssids":  [
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "dc:08:da:97:ac:08",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  83,
+                                                  "signal_dbm":  -58.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:dc",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  87,
+                                                  "signal_dbm":  -56.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:14",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  99,
+                                                  "signal_dbm":  -50.5
+                                              }
+                                          ],
+                        "sample":  7,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -51,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T12:19:55.0960896-04:00",
+                                          "ssid":  "SpectrumSetup-AC0A",
+                                          "channel":  44,
+                                          "signal_percent":  98,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  780,
+                                          "bssid":  "fa:33:74:1e:ff:14"
+                                      }
+                    },
+                    {
+                        "target_bssids":  [
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "dc:08:da:97:ac:08",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  83,
+                                                  "signal_dbm":  -58.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:dc",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  87,
+                                                  "signal_dbm":  -56.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:14",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  99,
+                                                  "signal_dbm":  -50.5
+                                              }
+                                          ],
+                        "sample":  8,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -51,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T12:19:57.2107186-04:00",
+                                          "ssid":  "SpectrumSetup-AC0A",
+                                          "channel":  44,
+                                          "signal_percent":  98,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  780,
+                                          "bssid":  "fa:33:74:1e:ff:14"
+                                      }
+                    },
+                    {
+                        "target_bssids":  [
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "dc:08:da:97:ac:08",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  83,
+                                                  "signal_dbm":  -58.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:dc",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  87,
+                                                  "signal_dbm":  -56.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:14",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  99,
+                                                  "signal_dbm":  -50.5
+                                              }
+                                          ],
+                        "sample":  9,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -51,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T12:19:59.3275875-04:00",
+                                          "ssid":  "SpectrumSetup-AC0A",
+                                          "channel":  44,
+                                          "signal_percent":  98,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  780,
+                                          "bssid":  "fa:33:74:1e:ff:14"
+                                      }
+                    },
+                    {
+                        "target_bssids":  [
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "dc:08:da:97:ac:08",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  83,
+                                                  "signal_dbm":  -58.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:dc",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  87,
+                                                  "signal_dbm":  -56.5
+                                              },
+                                              {
+                                                  "channel":  44,
+                                                  "radio_type":  "802.11ax",
+                                                  "bssid":  "fa:33:74:1e:ff:14",
+                                                  "ssid":  "SpectrumSetup-AC0A",
+                                                  "signal_percent":  99,
+                                                  "signal_dbm":  -50.5
+                                              }
+                                          ],
+                        "sample":  10,
+                        "interface":  {
+                                          "name":  "Wi-Fi",
+                                          "signal_dbm":  -51,
+                                          "tx_mbps":  866.7,
+                                          "state":  "connected",
+                                          "timestamp":  "2026-06-07T12:20:01.4448273-04:00",
+                                          "ssid":  "SpectrumSetup-AC0A",
+                                          "channel":  44,
+                                          "signal_percent":  98,
+                                          "radio_type":  "802.11ac",
+                                          "rx_mbps":  780,
+                                          "bssid":  "fa:33:74:1e:ff:14"
+                                      }
+                    }
+                ],
+    "capture_info":  {
+                         "sample_count":  10,
+                         "interval_seconds":  2,
+                         "notes":  "Baseline capture - compare against weak bedroom readings",
+                         "captured_at":  "2026-06-07T12:20:01.5607534-04:00",
+                         "location":  "living-room-two-pods",
+                         "target_ssid":  "SpectrumSetup-AC0A"
+                     }
+}

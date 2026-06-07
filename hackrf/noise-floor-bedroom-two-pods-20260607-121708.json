@@ -1,0 +1,149 @@
+{
+  "capture_info": {
+    "location": "bedroom-two-pods",
+    "captured_at": "2026-06-07T12:17:08.107337",
+    "ssid": "SpectrumSetup-AC0A",
+    "purpose": "Noise floor baseline before bedroom scan and power-off hotspot test",
+    "hackrf_settings": {
+      "lna_gain": 32,
+      "vga_gain": 40,
+      "bin_width_hz": 50000
+    }
+  },
+  "bands": {
+    "2.4ghz_ch11": {
+      "label": "2.4 GHz - Channel 11 (SpectrumSetup-AC0A)",
+      "channel": 11,
+      "center_freq_mhz": 2462,
+      "target_range_mhz": "2452-2472",
+      "noise_floor_dbm": -59.8,
+      "in_channel_stats": {
+        "min_dbm": -86.5,
+        "p10_dbm": -67.6,
+        "median_dbm": -59.9,
+        "mean_dbm": -60.7,
+        "p90_dbm": -54.5,
+        "max_dbm": -49.7
+      },
+      "out_of_channel_stats": {
+        "min_dbm": -88.6,
+        "p10_dbm": -67.3,
+        "median_dbm": -59.8,
+        "mean_dbm": -60.6,
+        "p90_dbm": -54.6,
+        "max_dbm": -39.2
+      },
+      "full_band_stats": {
+        "min_dbm": -88.6,
+        "p10_dbm": -67.3,
+        "median_dbm": -59.9,
+        "mean_dbm": -60.6,
+        "p90_dbm": -54.6,
+        "max_dbm": -39.2
+      },
+      "peak_in_channel_dbm": -49.7,
+      "snr_db": 10.1,
+      "sweep_file": "noise-bedroom-two-pods-2.4ghz_ch11-20260607-121708.txt"
+    },
+    "5ghz_ch157": {
+      "label": "5 GHz - Channel 157 (SpectrumSetup-AC0A)",
+      "channel": 157,
+      "center_freq_mhz": 5785,
+      "target_range_mhz": "5775-5795",
+      "noise_floor_dbm": -55.7,
+      "in_channel_stats": {
+        "min_dbm": -80.7,
+        "p10_dbm": -65.4,
+        "median_dbm": -56.7,
+        "mean_dbm": -57.3,
+        "p90_dbm": -50.8,
+        "max_dbm": -42.6
+      },
+      "out_of_channel_stats": {
+        "min_dbm": -82.7,
+        "p10_dbm": -64.1,
+        "median_dbm": -55.7,
+        "mean_dbm": -56.7,
+        "p90_dbm": -50.4,
+        "max_dbm": -44.4
+      },
+      "full_band_stats": {
+        "min_dbm": -82.7,
+        "p10_dbm": -64.5,
+        "median_dbm": -56.1,
+        "mean_dbm": -56.9,
+        "p90_dbm": -50.5,
+        "max_dbm": -42.6
+      },
+      "peak_in_channel_dbm": -42.6,
+      "snr_db": 13.1,
+      "sweep_file": "noise-bedroom-two-pods-5ghz_ch157-20260607-121708.txt"
+    }
+  },
+  "interference": {
+    "2.4ghz_full": {
+      "label": "2.4 GHz full ISM",
+      "sweep_range_mhz": "2400:2500",
+      "noise_floor_median_dbm": -59.6,
+      "strongest_non_target_peaks": [
+        {
+          "freq_mhz": 2439.95,
+          "power_dbm": -40.2
+        },
+        {
+          "freq_mhz": 2480.0,
+          "power_dbm": -43.0
+        },
+        {
+          "freq_mhz": 2400.0,
+          "power_dbm": -47.5
+        },
+        {
+          "freq_mhz": 2412.52,
+          "power_dbm": -48.7
+        },
+        {
+          "freq_mhz": 2494.95,
+          "power_dbm": -49.6
+        },
+        {
+          "freq_mhz": 2427.87,
+          "power_dbm": -51.0
+        }
+      ],
+      "sweep_file": "noise-bedroom-two-pods-2.4ghz_full-20260607-121708.txt"
+    },
+    "5ghz_lower": {
+      "label": "5 GHz UNII-2",
+      "sweep_range_mhz": "5700:5900",
+      "noise_floor_median_dbm": -56.4,
+      "strongest_non_target_peaks": [
+        {
+          "freq_mhz": 5857.97,
+          "power_dbm": -36.3
+        },
+        {
+          "freq_mhz": 5880.0,
+          "power_dbm": -42.4
+        },
+        {
+          "freq_mhz": 5759.95,
+          "power_dbm": -43.0
+        },
+        {
+          "freq_mhz": 5817.72,
+          "power_dbm": -43.5
+        },
+        {
+          "freq_mhz": 5833.96,
+          "power_dbm": -44.2
+        },
+        {
+          "freq_mhz": 5713.32,
+          "power_dbm": -45.8
+        }
+      ],
+      "sweep_file": "noise-bedroom-two-pods-5ghz_lower-20260607-121708.txt"
+    }
+  }
+}

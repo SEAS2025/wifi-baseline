@@ -1,0 +1,14 @@
+# Downloaded tooling (not part of survey)
+hackrf/src/
+hackrf/bin/
+hackrf/*.zip
+hackrf/*.pkg.tar.zst
+
+# Python
+__pycache__/
+*.pyc
+.Python
+
+# OS
+Thumbs.db
+.DS_Store

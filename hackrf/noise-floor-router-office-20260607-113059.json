@@ -1,0 +1,145 @@
+{
+  "capture_info": {
+    "location": "router-office",
+    "captured_at": "2026-06-07T11:30:59.093795",
+    "ssid": "SpectrumSetup-AC0A",
+    "purpose": "Noise floor baseline before bedroom scan and power-off hotspot test",
+    "hackrf_settings": {
+      "lna_gain": 32,
+      "vga_gain": 40,
+      "bin_width_hz": 50000
+    }
+  },
+  "bands": {
+    "2.4ghz_ch11": {
+      "label": "2.4 GHz - Channel 11 (SpectrumSetup-AC0A)",
+      "channel": 11,
+      "center_freq_mhz": 2462,
+      "target_range_mhz": "2452-2472",
+      "noise_floor_dbm": -59.1,
+      "in_channel_stats": {
+        "min_dbm": -79.7,
+        "p10_dbm": -67.7,
+        "median_dbm": -59.7,
+        "mean_dbm": -60.4,
+        "p90_dbm": -54.1,
+        "max_dbm": -51.1
+      },
+      "out_of_channel_stats": {
+        "min_dbm": -100.0,
+        "p10_dbm": -66.5,
+        "median_dbm": -59.1,
+        "mean_dbm": -59.8,
+        "p90_dbm": -53.7,
+        "max_dbm": -40.8
+      },
+      "full_band_stats": {
+        "min_dbm": -100.0,
+        "p10_dbm": -67.0,
+        "median_dbm": -59.3,
+        "mean_dbm": -60.0,
+        "p90_dbm": -53.9,
+        "max_dbm": -40.8
+      },
+      "peak_in_channel_dbm": -51.1,
+      "snr_db": 8.0,
+      "sweep_file": "noise-router-office-2.4ghz_ch11-20260607-113059.txt"
+    },
+    "5ghz_ch157": {
+      "label": "5 GHz - Channel 157 (SpectrumSetup-AC0A)",
+      "channel": 157,
+      "center_freq_mhz": 5785,
+      "target_range_mhz": "5775-5795",
+      "noise_floor_dbm": -56.3,
+      "in_channel_stats": {
+        "min_dbm": -77.6,
+        "p10_dbm": -64.0,
+        "median_dbm": -56.1,
+        "mean_dbm": -57.0,
+        "p90_dbm": -51.2,
+        "max_dbm": -46.5
+      },
+      "out_of_channel_stats": {
+        "min_dbm": -93.1,
+        "p10_dbm": -65.3,
+        "median_dbm": -56.3,
+        "mean_dbm": -57.3,
+        "p90_dbm": -51.0,
+        "max_dbm": -44.8
+      },
+      "full_band_stats": {
+        "min_dbm": -93.1,
+        "p10_dbm": -64.9,
+        "median_dbm": -56.3,
+        "mean_dbm": -57.2,
+        "p90_dbm": -51.1,
+        "max_dbm": -44.8
+      },
+      "peak_in_channel_dbm": -46.5,
+      "snr_db": 9.8,
+      "sweep_file": "noise-router-office-5ghz_ch157-20260607-113059.txt"
+    }
+  },
+  "interference": {
+    "2.4ghz_full": {
+      "label": "2.4 GHz full ISM",
+      "sweep_range_mhz": "2400:2500",
+      "noise_floor_median_dbm": -59.8,
+      "strongest_non_target_peaks": [
+        {
+          "freq_mhz": 2473.91,
+          "power_dbm": -35.1
+        },
+        {
+          "freq_mhz": 2440.0,
+          "power_dbm": -38.9
+        },
+        {
+          "freq_mhz": 2411.68,
+          "power_dbm": -49.7
+        },
+        {
+          "freq_mhz": 2494.6,
+          "power_dbm": -51.5
+        },
+        {
+          "freq_mhz": 2426.73,
+          "power_dbm": -51.7
+        }
+      ],
+      "sweep_file": "noise-router-office-2.4ghz_full-20260607-113059.txt"
+    },
+    "5ghz_lower": {
+      "label": "5 GHz UNII-2",
+      "sweep_range_mhz": "5700:5900",
+      "noise_floor_median_dbm": -56.1,
+      "strongest_non_target_peaks": [
+        {
+          "freq_mhz": 5857.97,
+          "power_dbm": -39.0
+        },
+        {
+          "freq_mhz": 5751.98,
+          "power_dbm": -42.7
+        },
+        {
+          "freq_mhz": 5713.32,
+          "power_dbm": -42.9
+        },
+        {
+          "freq_mhz": 5765.89,
+          "power_dbm": -44.3
+        },
+        {
+          "freq_mhz": 5700.0,
+          "power_dbm": -45.6
+        },
+        {
+          "freq_mhz": 5798.51,
+          "power_dbm": -45.6
+        }
+      ],
+      "sweep_file": "noise-router-office-5ghz_lower-20260607-113059.txt"
+    }
+  }
+}
